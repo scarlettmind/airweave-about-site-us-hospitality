@@ -169,7 +169,7 @@
   .hotel-gallery figure:hover figcaption::before{transform:scaleX(1)}
   .hotel-gallery figcaption i{font-style:normal;font-family:var(--sans);font-size:.7em;margin-left:10px;display:inline-block;opacity:0;transform:translate(-6px,4px);transition:opacity .4s ease,transform .4s ease}
   .hotel-gallery figure:hover figcaption i{opacity:1;transform:none}
-  .hotel-gallery.rc{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:none;aspect-ratio:auto;margin-top:clamp(8px,1vw,12px)}
+  .hotel-gallery.rc{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;aspect-ratio:auto;margin-top:clamp(8px,1vw,12px)}
   .hotel-gallery.rc figure{height:auto;aspect-ratio:4/3}
   .hotel-gallery.rc .g1{grid-row:auto}
   .hotel-gallery.rc .g4 figure,.hotel-gallery.rc .g4 img{transition-delay:.54s}
@@ -304,7 +304,6 @@
     .hero .heroimg{object-position:34% 50%}
     .airfiber-note .wrap{align-items:flex-start}
     .hotel-gallery figure{aspect-ratio:3/2}
-    .hotel-gallery.rc{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
   @media(prefers-reduced-motion:reduce){*{animation:none !important;scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
 </style>
